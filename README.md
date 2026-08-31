@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm selt rachid</h1>
-<h3 align="center">A passionate frontend developer from algeria</h3>
+<h1 align="center">Hi 👋,</h1>
+<h3 align="center">A passionate frontend developer</h3>
 
 - 🔭 I’m currently working on [reactjs](nextjs)
 
@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **reactjs , nextjs ,**
 
-- 📫 How to reach me **rachidselt@gmail.com**
+
 
 - ⚡ Fun fact **.....**
 
